@@ -1,0 +1,51 @@
+========================================
+   STUDENT RESULT ANALYSIS SYSTEM
+========================================
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 1
+
+--- ALL STUDENTS ---
+Roll_No   Name           Subject        Marks 
+----------------------------------------------
+101       Aman           Python         85    
+102       Riya           Python         92    
+103       Karan          Python         45    
+104       Neha           Python         78    
+105       Rohit          Python         38    
+106       Pooja          Python         82    
+----------------------------------------------
+Total records: 6
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 2
+
+--- STUDENTS WITH MARKS > 50 ---
+Roll_No   Name           Subject        Marks 
+----------------------------------------------
+101       Aman           Python         85    
+102       Riya           Python         92    
+104       Neha           Python         78    
+106       Pooja          Python         82    
+----------------------------------------------
+Total qualified students: 4
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 9
+Invalid choice. Please enter 1, 2 or 3.
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 3
+Thank you for using Student Result Analysis System. Goodbye!

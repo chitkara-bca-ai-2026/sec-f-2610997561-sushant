@@ -1,0 +1,51 @@
+==================================================
+              KEYWORD SEARCH UTILITY              
+==================================================
+
+Select an operation:
+1. Search Keyword in Document
+2. View Full Document
+3. Exit
+Enter choice (1-3): 1
+Enter keyword to search: AI
+--- Search Results for 'AI' ---
+Line 1 (1 match): Annual Technology and AI Progress Report.
+Line 3 (1 match): AI algorithms improved diagnostic accuracy in healthcare operations.
+Line 5 (1 match): The company plans further investments in AI research and machine learning.
+
+[FOUND] Total occurrences of 'AI': 3
+
+Select an operation:
+1. Search Keyword in Document
+2. View Full Document
+3. Exit
+Enter choice (1-3): 1
+Enter keyword to search: xyz
+--- Search Results for 'xyz' ---
+'xyz' was not found in the document.
+
+Select an operation:
+1. Search Keyword in Document
+2. View Full Document
+3. Exit
+Enter choice (1-3): 2
+--- Full Report Document (report.txt) ---
+ 1 | Annual Technology and AI Progress Report.
+ 2 | The adoption of Artificial Intelligence accelerated across business units.
+ 3 | AI algorithms improved diagnostic accuracy in healthcare operations.
+ 4 | Data engineering pipelines were upgraded to support real-time data streaming.
+ 5 | The company plans further investments in AI research and machine learning.
+
+Select an operation:
+1. Search Keyword in Document
+2. View Full Document
+3. Exit
+Enter choice (1-3): 9
+Invalid choice. Please enter 1, 2 or 3.
+
+Select an operation:
+1. Search Keyword in Document
+2. View Full Document
+3. Exit
+Enter choice (1-3): 3
+Thank you for using Keyword Search Utility. Goodbye!

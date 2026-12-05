@@ -1,0 +1,49 @@
+========================================
+     STUDENT NOTES MANAGEMENT SYSTEM
+========================================
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): 2
+
+--- Notes Content (notes.txt) ---
+No notes file exists yet. Please write some notes first.
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): 1
+Enter notes to save: Unit 5 covers file handling: open, read, write, and close modes.
+[SUCCESS] Notes successfully saved to 'notes.txt'.
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): 2
+
+--- Notes Content (notes.txt) ---
+Unit 5 covers file handling: open, read, write, and close modes.
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): 9
+[ERROR] Invalid choice. Please enter 1, 2 or 3.
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): 3
+
+Thank you for using the Notes Management System. Goodbye!

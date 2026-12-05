@@ -1,0 +1,65 @@
+========================================
+   STUDENT RECORDS MANAGEMENT SYSTEM
+========================================
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 1
+
+-- All Student Records --
+Roll No: 101 | Name: Aman | Marks: [85, 90, 78] | Total: 253 | Average: 84.33
+Roll No: 102 | Name: Riya | Marks: [92, 88, 95] | Total: 275 | Average: 91.67
+Roll No: 103 | Name: Karan | Marks: [70, 80, 75] | Total: 225 | Average: 75.00
+Total Students: 3
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 2
+
+-- Add New Student --
+Enter Roll Number: 104
+Enter Student Name: Neha
+Enter marks for Subject 1: 88
+Enter marks for Subject 2: 90
+Enter marks for Subject 3: 85
+Student 'Neha' (Roll No: 104) added successfully.
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 3
+Enter Roll Number to search: 104
+Roll No: 104 | Name: Neha | Marks: [88, 90, 85] | Total: 263 | Average: 87.67
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 3
+Enter Roll Number to search: 999
+No student found with Roll Number 999.
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 9
+Invalid choice. Please enter a number from 1 to 4.
+
+Select an option:
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter choice (1-4): 4
+Thank you for using the Student Records System. Goodbye!

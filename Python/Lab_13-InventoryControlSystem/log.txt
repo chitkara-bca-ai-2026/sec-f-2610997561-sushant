@@ -1,0 +1,79 @@
+=========================================
+         INVENTORY CONTROL SYSTEM        
+=========================================
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 1
+
+--- Current Inventory ---
+1. Notebook
+2. Pen
+3. Eraser
+4. Ruler
+
+=========================================
+         INVENTORY CONTROL SYSTEM        
+=========================================
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 2
+Enter item name to add: Marker
+[SUCCESS] "Marker" added to inventory.
+
+=========================================
+         INVENTORY CONTROL SYSTEM        
+=========================================
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 4
+
+[SUCCESS] Inventory sorted alphabetically.
+Updated Inventory:
+1. Eraser
+2. Marker
+3. Notebook
+4. Pen
+5. Ruler
+
+=========================================
+         INVENTORY CONTROL SYSTEM        
+=========================================
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 9
+
+[ERROR] Invalid choice. Please select a valid option (1-5).
+
+=========================================
+         INVENTORY CONTROL SYSTEM        
+=========================================
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 5
+
+Thank you for using the Inventory Control System. Goodbye!

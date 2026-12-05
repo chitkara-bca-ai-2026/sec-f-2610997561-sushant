@@ -20,13 +20,13 @@ def create_sample_file_if_missing(filename):
 def append_entry(filename, entry):
     """Add one new entry at the end of the file without erasing old entries."""
     with open(filename, "a") as f:
-        f.write(entry + "\n")  
+        f.write(entry + "\n")
     print(f"[SUCCESS] New entry logged to '{filename}'.")
 
 
 def display_log(filename):
     """Read the whole file and show every entry with a number."""
-    with open(filename, "r") as f: 
+    with open(filename, "r") as f:
         lines = [line.strip() for line in f if line.strip()]
 
     print("\n" + "=" * 15 + " DAILY LOG BOOK " + "=" * 15)
@@ -40,7 +40,7 @@ def main():
     create_sample_file_if_missing(FILENAME)
     print("=" * 12 + " OFFICE DAILY LOG BOOK " + "=" * 12)
 
-    while True: 
+    while True:
         print("\nSelect an operation:")
         print("1. Add Log Entry")
         print("2. Display Complete Log")
@@ -60,11 +60,11 @@ def main():
 
         elif choice == "3":
             print("Thank you for using the Daily Log Book. Goodbye!")
-            break 
+            break
 
         else:
             print("[ERROR] Invalid choice. Please enter 1, 2 or 3.")
 
 
 if __name__ == "__main__":
-    main()
+    main() 

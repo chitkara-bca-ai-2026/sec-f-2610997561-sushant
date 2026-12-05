@@ -1,0 +1,82 @@
+=== Modular Utility Calculator ===
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 1
+Enter first number: 25
+Enter second number: 5
+[RESULT] 25 + 5 = 30
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 4
+Enter first number: 10
+Enter second number: 0
+Error: cannot divide or take modulus by zero.
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 6
+Enter base: 2
+Enter exponent (press Enter for default 2): 
+[RESULT] 2 ^ 2 = 4
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 7
+
+--- Calculation History ---
+1. 25 + 5 = 30
+2. 2 ^ 2 = 4
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 9
+Invalid choice. Please enter a number from 1 to 8.
+
+Select an operation:
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus / Remainder (%)
+6. Power / Exponentiation (Default: square)
+7. View calculation history
+8. Exit
+Enter your choice (1-8): 8
+Exiting calculator. Goodbye!

@@ -1,0 +1,52 @@
+============ OFFICE DAILY LOG BOOK ============
+
+Select an operation:
+1. Add Log Entry
+2. Display Complete Log
+3. Exit
+Enter choice (1-3): 2
+
+=============== DAILY LOG BOOK ===============
+[01] 09:00 AM - System server startup verified.
+[02] 10:30 AM - Morning attendance synchronized.
+[03] 02:15 PM - Network security patch applied.
+
+Total Logged Entries: 3
+==============================================
+
+Select an operation:
+1. Add Log Entry
+2. Display Complete Log
+3. Exit
+Enter choice (1-3): 1
+Enter log entry: Office backup completed successfully.
+[SUCCESS] New entry logged to 'daily_log.txt'.
+
+Select an operation:
+1. Add Log Entry
+2. Display Complete Log
+3. Exit
+Enter choice (1-3): 2
+
+=============== DAILY LOG BOOK ===============
+[01] 09:00 AM - System server startup verified.
+[02] 10:30 AM - Morning attendance synchronized.
+[03] 02:15 PM - Network security patch applied.
+[04] Office backup completed successfully.
+
+Total Logged Entries: 4
+==============================================
+
+Select an operation:
+1. Add Log Entry
+2. Display Complete Log
+3. Exit
+Enter choice (1-3): 9
+[ERROR] Invalid choice. Please enter 1, 2 or 3.
+
+Select an operation:
+1. Add Log Entry
+2. Display Complete Log
+3. Exit
+Enter choice (1-3): 3
+Thank you for using the Daily Log Book. Goodbye!
