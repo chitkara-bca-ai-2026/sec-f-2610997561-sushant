@@ -1,50 +1,38 @@
 import numpy as np
 
-print("=" * 50)
-print("DATA ANALYSIS & VARIATION TOOL".center(50))
-print("=" * 50)
+print("=" * 45)
+print("DATA ANALYSIS & VARIATION TOOL".center(45))
+print("=" * 45)
 
 n = int(input("How many values do you want to analyze? "))
-values = []
-for i in range(1, n + 1):
-    value = float(input(f"Enter value {i}: "))
-    values.append(value)
 
-data = np.array(values)
+data = np.zeros(n)
+for i in range(n):
+    data[i] = float(input(f"Enter value {i + 1}: "))
 
-total = np.sum(data)
+print("\n--- Dataset Summary ---")
+print("Values Entered     :", data)
+print("Total Count        :", len(data))
+print(f"Sum                : {np.sum(data):.2f}")
+
 mean = np.mean(data)
-minimum = np.min(data)
-maximum = np.max(data)
-variance = np.var(data)
-std_dev = np.std(data)
-
-values_text = ", ".join(f"{v:.2f}" for v in data)
-
-print()
-print("--- Dataset Summary ---")
-print(f"Values Entered     : [{values_text}]")
-print(f"Total Count        : {len(data)}")
-print(f"Sum                : {total:.2f}")
 print(f"Mean (Average)     : {mean:.2f}")
-print(f"Minimum            : {minimum:.2f}")
-print(f"Maximum            : {maximum:.2f}")
+print(f"Minimum            : {np.min(data):.2f}")
+print(f"Maximum            : {np.max(data):.2f}")
 
-print()
-print("--- Spread & Variation Measures ---")
+print("\n--- Spread & Variation Measures ---")
+variance = np.var(data)
+std = np.std(data)
 print(f"Variance (var)     : {variance:.2f}")
-print(f"Std Deviation (std): {std_dev:.2f}")
+print(f"Std Deviation (std): {std:.2f}")
 
-if std_dev < 10:
+if std < 10:
     print("Spread Insight     : Low variation (values stay close to the mean).")
 else:
     print("Spread Insight     : High variation (values are widely spread out).")
 
-above_mean = data[data > mean]
-above_text = ", ".join(f"{v:.2f}" for v in above_mean)
-
-print()
-print("--- Values Above Mean ---")
-print(f"Above-Mean Values  : [{above_text}]")
-print(f"Count Above Mean   : {len(above_mean)}")
-print("=" * 50)
+print("\n--- Values Above Mean ---")
+above = data[data > mean]
+print("Above-Mean Values  :", above)
+print("Count Above Mean   :", len(above))
+print("=" * 45)

@@ -1,6 +1,6 @@
-==================================================
-            IMAGE DATA PROCESSING TOOL            
-==================================================
+=============================================
+          IMAGE DATA PROCESSING TOOL         
+=============================================
 
 --- 1. Original 4x4 Pixel Grid ---
 [[ 10  20  30  40]
@@ -11,25 +11,26 @@ Shape     : (4, 4)
 Dimensions: 2
 
 --- 2. Pixel Indexing ---
-Top-left pixel  [0, 0]  : 10
-Bottom-right    [-1, -1]: 160
-Enter row index (0-3) to inspect   : 1
-Enter column index (0-3) to inspect: 2
-Pixel at (1, 2) = 70
+Top-left pixel [0, 0]  : 10
+Bottom-right [-1, -1]  : 160
+Enter row index (0-3) to inspect   : Enter column index (0-3) to inspect: Pixel at (1, 2) = 70
 
 --- 3. Slicing & Cropping ---
-Enter column index (0-3) to extract full column: 1
-Column 1 pixels: [ 20  60 100 140]
+Enter column index (0-3) to extract full column: Column 1 pixels: [ 20  60 100 140]
 
 Cropped Top-Left 2x2 Region:
 [[10 20]
  [50 60]]
-Enter brightness value to add to cropped patch (e.g., 25): 25
-Brightened Crop:
+Enter brightness value to add to cropped patch (e.g., 25): Brightened Crop:
 [[35 45]
  [75 85]]
+
+Confirming the original 4x4 grid is unchanged:
+[[ 10  20  30  40]
+ [ 50  60  70  80]
+ [ 90 100 110 120]
+ [130 140 150 160]]
 Original Image Top-Left [0, 0] Still Unchanged: 10
-Original 4x4 grid unchanged: True
 
 --- 4. Reshaping & Orientation ---
 Reshaped (2x8):
@@ -42,4 +43,4 @@ Transposed (.T):
  [ 40  80 120 160]]
 Flattened Back to 1D: [ 10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160]
 Flattened Shape     : (16,)
-==================================================
+=============================================

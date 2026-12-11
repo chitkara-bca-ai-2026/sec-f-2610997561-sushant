@@ -1,27 +1,21 @@
-==================================================
-          DATA ANALYSIS & VARIATION TOOL
-==================================================
-How many values do you want to analyze? 5
-Enter value 1: 60
-Enter value 2: 70
-Enter value 3: 80
-Enter value 4: 90
-Enter value 5: 100
-
+=============================================
+        DATA ANALYSIS & VARIATION TOOL       
+=============================================
+How many values do you want to analyze? Enter value 1: Enter value 2: Enter value 3: Enter value 4: Enter value 5: 
 --- Dataset Summary ---
-Values Entered     : [60.00, 70.00, 80.00, 90.00, 100.00]
+Values Entered     : [ 60.  70.  80.  90. 100.]
 Total Count        : 5
 Sum                : 400.00
 Mean (Average)     : 80.00
 Minimum            : 60.00
 Maximum            : 100.00
-
+ 
 --- Spread & Variation Measures ---
 Variance (var)     : 200.00
 Std Deviation (std): 14.14
 Spread Insight     : High variation (values are widely spread out).
-
+ 
 --- Values Above Mean ---
-Above-Mean Values  : [90.00, 100.00]
+Above-Mean Values  : [ 90. 100.]
 Count Above Mean   : 2
-==================================================
+============================================= 
