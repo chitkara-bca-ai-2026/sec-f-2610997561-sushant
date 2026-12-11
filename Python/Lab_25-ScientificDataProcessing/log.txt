@@ -1,0 +1,27 @@
+=============================================
+        SCIENTIFIC DATA PROCESSING TOOL
+=============================================
+How many experimental readings do you want to enter? 4
+Enter reading 1: 22.5
+Enter reading 2: 24.0
+Enter reading 3: 25.5
+Enter reading 4: 28.0
+
+--- Array Details ---
+Original Readings : [22.5 24.  25.5 28. ]
+Dimensions (ndim) : 1
+Shape             : (4,)
+Total Items (size): 4
+Data Type (dtype) : float64
+Baseline (Zeros)  : [0. 0. 0. 0.]
+
+--- Adjust Readings ---
+Enter adjustment value to add (e.g., 2.5): 2.0
+Enter multiplier value to scale (e.g., 1.5): 1.5
+
+--- Adjusted Arrays ---
+After adding 2.0     : [24.5 26.  27.5 30. ]
+After multiplying by 1.5: [33.75 36.   38.25 42.  ]
+
+All output above is also saved in log.txt
+=============================================
